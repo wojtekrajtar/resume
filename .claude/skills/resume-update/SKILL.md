@@ -20,16 +20,18 @@ Use this skill to update `docs/resume.md` (and, where it fits, a "How I work" ca
    - strengthens an existing bullet (preferred),
    - needs a new bullet, or
    - belongs only in a case study or in the skills list.
-4. **Draft the bullets.** One line of action, method, and result. Start with a verb. Use numbers only if the source contains them; otherwise write `[metric needed: …]`.
-5. **Update the changelog.** Add an entry under "Unreleased" in `docs/changelog.md`.
-6. **Check.** Run `make lint` and `make site`. Open `_build/pdf/Wojciech-Rajtar-CV.pdf` and confirm that it's still two pages or fewer.
-7. **Report.** In the pull request description, list:
+4. **Get approval for changes to existing text.** If an item would change an existing bullet, show the original and proposed wording and wait for approval before editing.
+5. **Draft the new bullets.** One line of action, method, and result. Start with a verb. Use numbers only if the source contains them; otherwise write `[metric needed: …]`.
+6. **Update the changelog.** Add an entry under "Unreleased" in `docs/changelog.md`.
+7. **Check.** Run `make lint` and `make site`. Open `_build/pdf/Wojciech-Rajtar-CV.pdf` and confirm that it's still two pages or fewer.
+8. **Report.** In the pull request description, list:
    - each bullet you added or changed, with the item from the source that supports it,
    - the items you left out, and why,
    - any remaining `[metric needed]` placeholders.
 
 ## Don't
 
+- Reword, shorten, merge, or remove existing bullets without approval. Propose those changes as a list (original and proposed wording) and wait for a reply. See AGENTS.md, rule 5.
 - Rewrite sections that the source material doesn't touch.
 - Turn a team result into a personal one, or an idea into a shipped feature.
 - Add tools to the skills list that the source doesn't show being used.
