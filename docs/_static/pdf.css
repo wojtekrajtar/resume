@@ -24,7 +24,7 @@
 
 @page {
   size: A4;
-  margin: 16mm 17mm 16mm 17mm;
+  margin: 13mm 15mm 14mm 15mm;
   @bottom-right {
     content: "Wojciech Rajtar · " counter(page) " / " counter(pages);
     font-family: "Inter", sans-serif;
@@ -33,12 +33,12 @@
   }
 }
 
-html { font-size: 9.4pt; }
+html { font-size: 9pt; }
 
 body {
   font-family: "Inter", sans-serif;
   color: #1d1d1f;
-  line-height: 1.42;
+  line-height: 1.36;
   margin: 0;
   hyphens: manual;
 }

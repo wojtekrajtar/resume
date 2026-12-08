@@ -29,7 +29,7 @@ Technical writer and editor with 4+ years of experience owning and creating user
 
 Experienced in docs-as-code workflows (Markdown, Git, GitHub, Sphinx, CI) and in agentic documentation workflows built with Claude Code, MCP connectors, and reusable agent skills. Track record of leading content audits, defining style guidelines for large knowledge bases, and designing information architecture.
 
-Works closely with globally distributed, cross-functional teams to turn unstructured ideas and technical updates, particularly in AI, cloud, and developer tooling, into clear, accessible documentation for engineering and end-user audiences.
+Works closely with globally distributed, cross-functional teams to turn unstructured ideas and technical updates—particularly in AI, cloud, and developer tooling—into clear, accessible narratives for engineering and end-user audiences.
 
 ## Experience
 
@@ -38,37 +38,39 @@ Works closely with globally distributed, cross-functional teams to turn unstruct
 {.resume-meta}
 Montreal, Canada · Remote (Poland) · April 2025–present
 
-- **Documentation ownership and quality:** Own and maintain the 800-article [Velixo Help Center](https://www.velixo.com/help/) as its sole writer, from planning and authoring to auditing and release notes.
-  - Conduct content audits across the knowledge base to find gaps, redundancies, and inconsistencies, which raises the editorial standard and improves discoverability.
+- **Documentation ownership and quality:** Own and maintain the [Velixo Help Center](https://www.velixo.com/help/) as its sole writer, from planning and authoring to auditing and release notes.
+  - Conduct comprehensive content audits across the 800-article knowledge base to identify gaps, redundancies, and inconsistencies, raising the overall editorial standard and improving content discoverability.
   - Create and maintain the style guide and documentation templates, ensuring a consistent voice and structure across product documentation and support content.
-  - Reorganized the information architecture during a platform migration to improve navigation and make key content easier to find.
-  - Ensure content is accessible to human readers and to internal and external AI agents, structuring information for AI-powered search and assistance.
+  - Reorganize information architecture during platform migration to improve navigation, reduce friction, and make key content easier to find for target audiences.
+  - Ensure accessibility of content for both human readers and internal/external AI agents, structuring information to support AI-powered search, assistance, and automation flows.
+  - Provide UX writing support and HTML/CSS adjustments to enhance documentation usability and readability.
 - **Agentic documentation workflows:** Design and run documentation workflows with Claude, Claude Code, and MCP connectors to Jira and Confluence.
+  - Establish AI-augmented technical writing workflows for flow automation, mass editing, content reuse, SEO, accessibility, and content auditing, increasing publishing velocity without sacrificing quality.
   - Draft from Jira tickets into staged drafts, with unverified claims flagged inline and diff-checked writes to live pages after review.
   - Verify product-behavior claims against source code with Claude Code before publishing, catching errors that specifications alone would have missed.
-  - Built an agentic pipeline that mines AI-assistant usage telemetry for questions the documentation doesn't answer, then files documentation tickets and drafts article stubs for human review.
+  - Introduce agentic flows for documentation improvement based on telemetry data, surfacing content issues and opportunities from real user behavior: a pipeline that mines AI-assistant usage for unanswered questions, files documentation tickets, and drafts article stubs for human review.
   - Capture documentation processes as reusable agent skills and project instructions (writing rules, verification standards, guardrails for live edits), so AI-assisted work stays consistent across sessions.
-  - Run batch content operations on structured page content, including image alt text for accessibility, article summaries for search, and fixes for broken references.
 - **Release documentation and docs operations:** Keep documentation current with each release while reducing maintenance overhead.
-  - Test and document new features in time for release; author release notes and patch notes that make product updates clear to customers.
+  - Test and document new features and changes in time for release; author release notes and patch notes that make product and business updates legible to customers.
   - Built an internal tool that drafts monthly release notes from Jira into Confluence, governed by editorial guidelines shared by human editors and the tool.
-  - Reduce maintenance overhead with conditional content, Jira workflows, and automation, including a required documentation-intake field and queries that surface undocumented work.
+  - Reduce documentation maintenance overhead by introducing conditional content, optimized Jira workflows (including a required documentation-intake field), and automations, making long-form and reference material easier to keep current.
 - **Collaboration and leadership:** Work across teams and manage external contributors.
-  - Collaborate with R&D, QA, support, customer success, business analysts, and leadership to plan documentation around the roadmap.
-  - Hire and manage contractors, and review and edit their work.
+  - Collaborate with R&D, QA engineers, support, and customer success teams to understand complex technical concepts and translate them into clear, user-centered documentation, guides, and release narratives.
+  - Work closely with BAs, CTO, and CEO to understand roadmap and strategy and plan documentation structure and releases accordingly, aligning content with product and business priorities.
+  - Hire contractors and manage their work, reviewing and editing contributions to maintain editorial standards.
 
 ### Open Source Technical Writer, Antmicro
 
 {.resume-meta}
 Gdańsk, Poland · October 2022–March 2025
 
-- Wrote and edited technical blog posts, marketing content, EU-funded project deliverables, slide decks, white papers, and conference abstracts covering AI, hardware, and cloud topics.
-- Led weekly and monthly documentation and content planning meetings to coordinate priorities and editorial quality across deliverables.
-- Created, reviewed and rewrote developer documentation, including API reference, for open source software projects.
+- Wrote and edited technical blog posts, marketing content, EU-funded project deliverables, slide decks, presentations, white papers, and conference abstracts, covering AI, hardware, and cloud topics.
+- Led weekly and monthly documentation and content planning meetings, coordinating priorities and ensuring consistent editorial quality across deliverables.
+- Created, reviewed, and rewrote developer documentation (including API reference) for open source software projects, improving clarity and accessibility for technical audiences.
 - Championed a docs-as-code, Git-based approach with CI deployment, giving the documentation team stronger editorial control over releases and review workflows.
-- Worked with engineers and subject matter experts on ASIC/FPGA development, IoT, LLMs, and cloud infrastructure, turning complex concepts into clear documentation and articles.
-- Aligned documentation and marketing efforts across teams; provided engineers with language and documentation support.
-- Onboarded and mentored new team members, prepared training sessions and materials, and conducted content reviews.
+- Collaborated with engineers and subject matter experts to understand complex technical concepts in ASIC/FPGA development, IoT solutions, LLMs, and cloud infrastructure, turning technical jargon into clear documentation and articles.
+- Drove cross-team and cross-department communication to align documentation and marketing efforts; provided engineers and specialists with language and documentation support.
+- Inducted and mentored new team members, prepared training sessions and materials, and conducted content reviews.
 
 ### Localization QA Tester, Electronic Arts
 
@@ -89,7 +91,7 @@ Bachelor's degree in English, major in linguistics and translation · 2010–201
 
 - Bachelor thesis in sociolinguistics and phonology: "Target group effect on accent/dialect used in radio advertising."
 - Paper on formulaic expressions and naturalness of language, published in a student journal.
-- Coursework in computational linguistics, information structure, and text analysis.
+- Relevant coursework included computational linguistics, information structure, and text analysis, providing a foundation for technical documentation and content organization work.
 
 ## Skills and tools
 
@@ -112,4 +114,4 @@ Media
 : Photography fundamentals · photo and video editing (Adobe Creative Suite, GIMP, Inkscape)
 
 Working style
-: Presentation skills · task delegation and coordination · building relationships with SMEs, customers, and stakeholders · openness to feedback
+: Great presentation skills · task delegation and effective coordination · ease in creating and maintaining relationships with SMEs, customers, and stakeholders · self-confidence, openness to constructive feedback, and desire for self-improvement

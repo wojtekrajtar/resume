@@ -14,7 +14,7 @@ from datetime import date
 project = "Wojciech Rajtar"
 author = "Wojciech Rajtar"
 copyright = f"{date.today().year}, Wojciech Rajtar"
-release = "1.1.0"
+release = "1.1.1"
 
 SITE_URL = "https://wojtekrajtar.github.io/resume/"
 
