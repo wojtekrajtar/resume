@@ -1,0 +1,6 @@
+# Unfilled metric placeholders must never be published.
+extends: existence
+message: "Unresolved placeholder '%s'. Fill in the metric or remove the claim."
+level: error
+raw:
+  - '\[(metric needed|confirm|TODO|TBD)[^\]]*\]'

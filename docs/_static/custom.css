@@ -1,0 +1,59 @@
+/* Site styles on top of Furo. */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/Inter-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/Inter-SemiBold.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/Inter-Bold.woff2") format("woff2");
+}
+
+.lead {
+  font-size: 1.25rem;
+  color: var(--color-foreground-secondary);
+  margin-top: -0.5rem;
+}
+
+.resume-contact {
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.resume-meta {
+  color: var(--color-foreground-secondary);
+  font-size: 0.92rem;
+  margin-top: -0.4rem;
+}
+
+/* Resume headings: job titles a little tighter than default h3. */
+article h3 {
+  margin-top: 1.6rem;
+  margin-bottom: 0.4rem;
+}
+
+dl.myst dt,
+dl.field-list dt {
+  font-weight: 600;
+}
+
+.sd-card-footer {
+  font-size: 0.85rem;
+  color: var(--color-foreground-secondary);
+}
+
+.resume-contact p { margin: 0.15rem 0; }
+.resume-contact p:first-child strong { font-size: 1.35rem; }

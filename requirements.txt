@@ -1,1 +1,11 @@
-https://github.com/antmicro/antmicro-sphinx-utils/archive/main.zip
+sphinx==9.2.0
+myst-parser==5.2.0
+furo==2025.12.19
+sphinx-design==0.8.0
+sphinx-copybutton==0.5.2
+sphinx-sitemap==2.9.1
+sphinxext-opengraph==0.13.0
+sphinx-llm==1.1.0
+weasyprint==70.0
+sphinx-autobuild
+pypdf

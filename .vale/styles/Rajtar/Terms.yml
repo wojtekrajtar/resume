@@ -1,0 +1,17 @@
+# Preferred spellings of product and technology names.
+extends: substitution
+message: "Use '%s' instead of '%s'."
+level: error
+ignorecase: false
+swap:
+  Github: GitHub
+  Gitlab: GitLab
+  github actions: GitHub Actions
+  Javascript: JavaScript
+  Markdown lint: markdownlint
+  e-mail: email
+  Jira's JQL: JQL
+  docs as code: docs-as-code
+  Docs as code: Docs-as-code
+  Claude code: Claude Code
+  open-source software: open source software

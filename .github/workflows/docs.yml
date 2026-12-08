@@ -1,0 +1,115 @@
+name: Docs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1" # weekly link check, Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  VALE_VERSION: "3.30.0"
+  PYTHON_VERSION: "3.13"
+
+jobs:
+  lint:
+    name: Lint
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Vale
+        run: |
+          curl -sSL "https://github.com/errata-ai/vale/releases/download/v${VALE_VERSION}/vale_${VALE_VERSION}_Linux_64-bit.tar.gz" \
+            | tar -xz -C /usr/local/bin vale
+          vale --version
+
+      - name: Vale
+        run: |
+          vale sync
+          vale --no-wrap --minAlertLevel=warning docs README.md AGENTS.md CLAUDE.md
+
+      - name: markdownlint
+        uses: DavidAnson/markdownlint-cli2-action@v25
+
+  build:
+    name: Build
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history for "last updated" dates
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install WeasyPrint system libraries
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libpango-1.0-0 libpangoft2-1.0-0
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build site and PDF (warnings are errors)
+        run: make site
+
+      - name: Check PDF length
+        run: |
+          pages=$(python -c "from pypdf import PdfReader; print(len(PdfReader('_build/pdf/Wojciech-Rajtar-CV.pdf').pages))")
+          echo "Resume PDF: ${pages} pages" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$pages" -gt 2 ]; then echo "::error::The resume PDF is longer than two pages."; exit 1; fi
+
+      - name: Upload resume PDF for review
+        uses: actions/upload-artifact@v7
+        with:
+          name: resume-pdf
+          path: _build/pdf/Wojciech-Rajtar-CV.pdf
+
+      - name: Upload site for Pages
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _build/html
+
+  linkcheck:
+    name: Link check
+    runs-on: ubuntu-latest
+    continue-on-error: true # external sites are sometimes down
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: make linkcheck
+
+  deploy:
+    name: Deploy
+    needs: [lint, build]
+    if: github.event_name != 'pull_request' && github.event_name != 'schedule' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,19 @@
+# markdownlint configuration. MyST adds directive syntax that plain Markdown
+# rules don't know about, so a few rules are relaxed.
+config:
+  default: true
+  MD013: false        # line length: prose is one paragraph per line
+  MD033: false        # inline HTML (comments in templates)
+  MD041: false        # pages may start with front matter
+  MD025:              # one H1 per page, front matter titles ignored
+    front_matter_title: ""
+  MD046: false        # MyST directives use fenced blocks; code style varies
+  MD024:
+    siblings_only: true
+globs:
+  - "docs/**/*.md"
+  - "*.md"
+  - ".claude/**/*.md"
+ignores:
+  - "_build/**"
+  - "node_modules/**"
