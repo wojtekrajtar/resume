@@ -1,0 +1,33 @@
+# Filler words and phrases that often show up in AI-generated text.
+extends: existence
+message: "Avoid '%s'; say what you mean plainly."
+level: error
+ignorecase: true
+tokens:
+  - delve
+  - delves
+  - delving
+  - leverage
+  - leveraging
+  - seamless
+  - seamlessly
+  - robust
+  - cutting-edge solution
+  - game-changer
+  - game-changing
+  - unlock
+  - unlocks
+  - empower
+  - empowers
+  - elevate
+  - supercharge
+  - synergy
+  - in today's
+  - ever-evolving
+  - fast-paced
+  - tapestry
+  - testament to
+  - it's worth noting
+  - needless to say
+  - best-in-class
+  - world-class
