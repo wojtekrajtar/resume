@@ -2,6 +2,12 @@
 
 Release notes for this resume and site. Versions follow [semantic versioning](https://semver.org/): a major version for a new structure, a minor version for new content and a patch for fixes.
 
+## 1.1.0 (December 2026)
+
+### Changed
+
+- Grouped the Velixo bullets under four themes: documentation ownership and quality, agentic documentation workflows, release documentation and docs operations, and collaboration and leadership.
+
 ## 1.0.0 (December 2026)
 
 ### New
