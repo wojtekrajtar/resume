@@ -157,4 +157,6 @@ linkcheck_anchors = False
 linkcheck_ignore = [
     # LinkedIn blocks automated requests (HTTP 999).
     r"https://www\.linkedin\.com/.*",
+    # The PDF is copied into the site after the HTML build (see `make site`).
+    r"_static/Wojciech-Rajtar-CV\.pdf",
 ]
