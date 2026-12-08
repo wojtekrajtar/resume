@@ -90,6 +90,10 @@ h3 {
 ul { margin: 0.1em 0 0.4em; padding-left: 1.1em; }
 li { margin: 0 0 0.18em; }
 li p { margin: 0; }
+li > strong:first-child, li > p > strong:first-child { color: #1d1d1f; }
+ul ul { margin: 0.12em 0 0.3em; padding-left: 1.05em; list-style-type: "– "; }
+ul ul li { margin-bottom: 0.1em; }
+li:has(> ul) { margin-bottom: 0.35em; }
 
 dl { margin: 0; display: grid; grid-template-columns: 34mm 1fr; column-gap: 4mm; row-gap: 0.25em; }
 dt { font-weight: 600; }
