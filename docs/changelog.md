@@ -2,6 +2,14 @@
 
 Release notes for this resume and site. Versions follow [semantic versioning](https://semver.org/): a major version for a new structure, a minor version for new content and a patch for fixes.
 
+## 1.1.1 (December 2026)
+
+### Fixed
+
+- Restored the original wording of the Antmicro and Velixo bullets, the profile, education, and working-style skills, which had been shortened during the conversion to the site.
+- Restored the UX writing and HTML/CSS bullet for Velixo.
+- Tightened the PDF margins and type size so the full wording still fits on two pages.
+
 ## 1.1.0 (December 2026)
 
 ### Changed
